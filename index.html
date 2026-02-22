@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Invitación Hamburguesa</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #ff7043;
+            font-family: Arial, sans-serif;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            width: 300px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px;
+            border: none;
+            background: #ff5722;
+            color: white;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <div id="uno">
+        <h2>🍔 Invitación</h2>
+        <p>¿Te gustaría ir a comer una hamburguesa conmigo?</p>
+        <button onclick="siguiente()">Continuar</button>
+    </div>
+
+    <div id="dos" class="hidden">
+        <h2>📅 El plan</h2>
+        <p>Comer hamburguesas, hablar y pasarla bien 😄</p>
+    </div>
+</div>
+
+<script>
+    function siguiente() {
+        document.getElementById("uno").classList.add("hidden");
+        document.getElementById("dos").classList.remove("hidden");
+    }
+</script>
+
+</body>
+</html>
